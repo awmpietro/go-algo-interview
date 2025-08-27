@@ -1,0 +1,89 @@
+PRIVATE LICENSE AGREEMENT
+
+Copyright (c) 2025 [Arthur Mastropietro]
+All Rights Reserved.
+
+This software and associated documentation files (the "Software") are the 
+confidential and proprietary information of [Your Company/Organization Name] 
+("Licensor"). The Software is licensed, not sold, to you ("Licensee") for use 
+solely in connection with the evaluation and assessment of programming skills 
+during technical interviews.
+
+1. GRANT OF LICENSE
+Subject to the terms and conditions of this License Agreement, Licensor hereby 
+grants to Licensee a limited, non-exclusive, non-transferable, revocable license 
+to use the Software solely for the purpose of evaluating programming skills 
+during technical interviews and assessments.
+
+2. RESTRICTIONS
+Licensee shall not:
+   a) Copy, modify, adapt, alter, translate, or create derivative works based 
+      on the Software;
+   b) Reverse engineer, decompile, disassemble, or otherwise attempt to derive 
+      the source code of the Software;
+   c) Distribute, sublicense, rent, lease, loan, or otherwise make the Software 
+      available to any third party;
+   d) Remove, alter, or obscure any proprietary notices on the Software;
+   e) Use the Software for any commercial purpose or for any purpose other than 
+      technical interview evaluations;
+   f) Attempt to gain unauthorized access to any portion of the Software or any 
+      systems or networks connected to the Software.
+
+3. OWNERSHIP
+The Software is owned by Licensor and is protected by copyright laws and 
+international copyright treaties, as well as other intellectual property laws 
+and treaties. The Software is licensed, not sold. This License Agreement does 
+not grant Licensee any rights to trademarks or service marks of Licensor.
+
+4. CONFIDENTIALITY
+The Software contains confidential and proprietary information of Licensor. 
+Licensee agrees to maintain the confidentiality of the Software and to use 
+reasonable efforts to protect the confidentiality of the Software, including 
+ensuring that employees and agents who have access to the Software are bound by 
+confidentiality obligations.
+
+5. DISCLAIMER OF WARRANTIES
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS 
+OR IMPLIED, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF 
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. 
+LICENSOR DOES NOT WARRANT THAT THE SOFTWARE WILL MEET LICENSEE'S REQUIREMENTS 
+OR THAT THE OPERATION OF THE SOFTWARE WILL BE UNINTERRUPTED OR ERROR-FREE.
+
+6. LIMITATION OF LIABILITY
+IN NO EVENT SHALL LICENSOR BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, 
+CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING BUT NOT LIMITED TO LOSS OF 
+PROFITS, DATA, USE, GOODWILL, OR OTHER INTANGIBLE LOSSES, ARISING OUT OF OR 
+RELATED TO THIS LICENSE AGREEMENT OR THE USE OF THE SOFTWARE, WHETHER BASED ON 
+CONTRACT, TORT, NEGLIGENCE, STRICT LIABILITY, OR OTHERWISE.
+
+7. TERMINATION
+This License Agreement is effective until terminated. Licensor may terminate 
+this License Agreement at any time if Licensee fails to comply with any of the 
+terms and conditions of this License Agreement. Upon termination, Licensee shall 
+immediately cease all use of the Software and destroy all copies of the Software 
+in its possession or control.
+
+8. GENERAL PROVISIONS
+   a) This License Agreement constitutes the entire agreement between the parties 
+      concerning the subject matter hereof and supersedes all prior or 
+      contemporaneous oral or written agreements concerning such subject matter.
+   b) This License Agreement shall be governed by and construed in accordance 
+      with the laws of [Your Jurisdiction].
+   c) If any provision of this License Agreement is held to be invalid or 
+      unenforceable, the remaining provisions shall continue in full force and 
+      effect.
+   d) The waiver by either party of any default or breach of this License 
+      Agreement shall not constitute a waiver of any other or subsequent default 
+      or breach.
+
+9. CONTACT INFORMATION
+For questions regarding this License Agreement, please contact:
+[Your Company/Organization Name]
+[Your Address]
+[Your Email]
+[Your Phone Number]
+
+Effective Date: [Date]
+
+By using the Software, Licensee acknowledges that they have read this License 
+Agreement, understand it, and agree to be bound by its terms and conditions.
